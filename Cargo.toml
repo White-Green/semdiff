@@ -75,7 +75,7 @@ symphonia = { default-features = true, features = ["all"], version = "0.6.0" }
 thiserror = { default-features = false, version = "2.0.19" }
 windows-sys = { default-features = false, features = [
   "Win32_Storage_FileSystem",
-], version = "0.61.2" }
+], version = "0.101.0" }
 xxhash-rust = { default-features = false, features = [
   "xxh3",
 ], version = "0.8.18" }
