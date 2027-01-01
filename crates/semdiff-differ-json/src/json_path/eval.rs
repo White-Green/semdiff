@@ -152,7 +152,7 @@ pub(crate) struct JsonPathMatchState<'state, 'path, V> {
     current: V,
     descendant_active: &'state mut Vec<&'path [Segment]>,
     descendant_start: usize,
-    child_active: SmallVec<[&'path [Segment]; 8]>,
+    child_active: SmallVec<&'path [Segment], 8>,
     matched: bool,
 }
 
@@ -826,8 +826,8 @@ impl<'a> JsonPathMatcher<'a> {
 
 fn activate_segments<'path>(
     segments: &'path [Segment],
-    child_active: &mut SmallVec<[&'path [Segment]; 8]>,
-    descendant_active: &mut SmallVec<[&'path [Segment]; 8]>,
+    child_active: &mut SmallVec<&'path [Segment], 8>,
+    descendant_active: &mut SmallVec<&'path [Segment], 8>,
     matched: &mut bool,
 ) {
     match segments.first() {
