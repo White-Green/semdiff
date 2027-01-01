@@ -437,7 +437,7 @@ dependencies = [
  "lebe",
  "miniz_oxide 0.8.9",
  "multiversion",
- "smallvec",
+ "smallvec 1.16.7",
  "zune-inflate",
 ]
 
@@ -898,7 +898,7 @@ dependencies = [
  "cfg-if",
  "libc",
  "redox_syscall",
- "smallvec",
+ "smallvec 1.16.7",
  "windows-link 0.2.1",
 ]
 
@@ -1256,7 +1256,7 @@ dependencies = [
  "semdiff-output",
  "serde_json",
  "similar",
- "smallvec",
+ "smallvec 2.0.0",
  "thiserror",
 ]
 
@@ -1364,6 +1364,12 @@ name = "smallvec"
 version = "1.16.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
+
+[[package]]
+name = "smallvec"
+version = "2.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "67e30a71d94fb456138fe66a47afec4a944113e0ae911e6f58237c089ed39915"
 
 [[package]]
 name = "stable_deref_trait"
@@ -1506,7 +1512,7 @@ dependencies = [
  "log",
  "num-complex",
  "rustfft",
- "smallvec",
+ "smallvec 1.16.7",
 ]
 
 [[package]]
@@ -1577,7 +1583,7 @@ dependencies = [
  "lazy_static",
  "log",
  "regex-lite",
- "smallvec",
+ "smallvec 1.16.7",
  "symphonia-core",
 ]
 
